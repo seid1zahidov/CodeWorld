@@ -1,0 +1,435 @@
+main {
+    .JoinUsSection {
+        font-size: 20px;
+
+        &Img {
+            position: relative;
+
+            img {
+                width: 100%;
+                height: 835px;
+                display: block;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 180px;
+                background: linear-gradient(to top, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+                pointer-events: none;
+            }
+
+            &Text {
+                position: absolute;
+                top: 109px;
+                left: 90px;
+                width: 1120px;
+                color: #ffff;
+
+                h1 {
+                    font-size: 84px;
+                    line-height: 90px;
+                    font-weight: 800;
+                    font-style: ExtraBold;
+                }
+
+                h5 {
+                    margin-top: 43px;
+                    font-weight: 600;
+                    font-size: 36px;
+                    font-style: SemiBold;
+                }
+
+                ul {
+                    display: flex;
+                    gap: 21px;
+                    width: 907px;
+                    flex-wrap: wrap;
+                    margin-top: 11px;
+
+                    li {
+                        font-size: 20px;
+                        font-weight: 400;
+                    }
+                }
+
+                button {
+                    margin-top: 32px;
+                    background-color: #A25905;
+                    width: 211px;
+                    height: 62px;
+                    border-radius: 0px 23px 0 23px;
+                    font-size: 24px;
+                    font-weight: 500;
+                    font-style: medium;
+
+                }
+
+            }
+        }
+    }
+
+    .About {
+        padding: 120px 80px 0px 80px;
+
+        &Up {
+            display: flex;
+            align-items: center;
+
+            margin-bottom: 16px;
+            color: #023047;
+
+            span {
+                font-size: 36px;
+                font-weight: 600;
+                font-size: SemiBold;
+            }
+
+            img {
+                display: inline;
+                margin-left: 16px;
+            }
+        }
+
+        &Cards {
+            margin-bottom: 120px;
+            display: flex;
+            gap: 23px;
+            flex-wrap: wrap;
+            position: relative;
+            justify-content: start;
+            margin-left: -18px;
+
+            .Card {
+
+                background-color: #D1B200;
+                width: 372px;
+                height: 135px;
+                padding: 17px 18px 17px 18px;
+                color: #023047;
+                position: relative;
+                overflow: hidden;
+                margin-left: 22px;
+
+                /* kənardan çıxanhissəni gizlətmək üçün */
+                .face {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+
+                    .line {
+                        margin-top: 37.67px;
+                    }
+
+                    h1 {
+                        font-size: 24px;
+                        font-weight: 500;
+                        font-style: Medium;
+                    }
+                }
+
+                .hovers {
+                    position: absolute;
+                    top: 63px;
+                    left: 0;
+                    width: 372px;
+                    height: 100px;
+                    transform: translateX(-100%);
+                    transition: transform 0.5s ease;
+                    background-color: #D1B200;
+                    padding: 0px 18px 0px 18px;
+                    flex-wrap: wrap;
+
+                    h1 {
+                        font-weight: bold;
+                    }
+
+                    .text {
+                        display: flex;
+                        justify-content: space-between;
+                    }
+
+                    p {
+                        display: inline;
+                    }
+
+                    img {
+                        display: inline;
+                    }
+                }
+            }
+
+            :hover {
+                .hovers {
+                    transform: translateX(0);
+                    /* hover zamanı soldan sağa gəlir */
+
+                }
+            }
+        }
+    }
+
+    .Teacher {
+        padding: 0px 80px 120px 80px;
+
+        &Up {
+            display: flex;
+            align-items: center;
+
+            margin-bottom: 16px;
+
+            span {
+                font-size: 36px;
+                font-weight: 600;
+                font-size: SemiBold;
+                color: #023047;
+            }
+
+            img {
+                display: inline;
+                margin-left: 16px;
+            }
+        }
+
+        .TeacherCarusel {
+            .react-multiple-carousel__arrow--left {
+                display: none !important;
+            }
+
+            .react-multiple-carousel__arrow--right {
+                display: none !important;
+            }
+        }
+
+    }
+
+    .Scholarships {
+        padding: 0px 80px 120px 80px;
+        position: relative;
+
+        &Up {
+            display: flex;
+            align-items: center;
+
+            margin-bottom: 16px;
+
+            span {
+                font-size: 36px;
+                font-weight: 600;
+                font-size: SemiBold;
+                color: #023047;
+            }
+
+            img {
+                display: inline;
+                margin-left: 16px;
+            }
+        }
+
+        .ScholarshipsCard {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            margin-right: 60px;
+            margin-bottom: 120px;
+
+            .cards {
+                display: flex;
+                gap: 22.8px;
+
+                .card {
+                    background: linear-gradient(to bottom, #ffffff, #8ECAE6 30%, #8ECAE6 70%, #ffffff);
+                    width: 303px;
+                    height: 456px;
+                    padding: 56px 20px 50px 20px;
+
+                    h1 {
+                        margin-top: 71px;
+                        font-weight: 600;
+                        font-size: 28px;
+                        font-style: SemiBold;
+                        color: #023047;
+                    }
+
+                    p {
+                        margin-top: 6px;
+                        font-size: 20px;
+                        font-weight: 400;
+                        font-style: Regular;
+                    }
+                }
+
+            }
+
+            button {
+                position: absolute;
+                right: 9.5rem;
+                top: 36rem;
+                width: 233px;
+                height: 53px;
+                background-color: #A25905;
+                color: #ffff;
+                border-radius: 0px 23px 0 23px;
+            }
+        }
+    }
+
+    .Reaction {
+        padding: 0px 80px 120px 80px;
+
+        &Up {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+
+            span {
+                font-size: 36px;
+                font-weight: 600;
+                font-size: SemiBold;
+                color: #023047;
+            }
+
+            img {
+                display: inline;
+                margin-left: 16px;
+            }
+        }
+
+        &main {
+            display: grid;
+            grid-template-columns: 20% 80%;
+            gap: 77px;
+            margin-top: 16px;
+            align-items: center;
+
+        }
+    }
+}
+
+
+@media (max-width: 480px) {
+    .JoinUsSection {
+        .JoinUsSectionImg {
+            overflow: hidden;
+        }
+
+        .JoinUsSectionImgText {
+            left: 36px;
+            width: 370px;
+            top: 50px;
+        }
+
+        .JoinUsSectionImgText h1 {
+            font-size: 36px;
+        }
+
+        .JoinUsSectionImgText ul {
+            width: 370px;
+        }
+
+        .JoinUsSectionImgText h5 {
+            margin-top: 30px;
+        }
+    }
+
+    .About {
+        padding: 120px 30px 0px 30px !important;
+    }
+
+    .Scholarships {
+        overflow: hidden;
+        padding: 0px 0px 120px 0px !important;
+        margin-left: 55px;
+
+        .cards {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        button {
+            top: 127rem !important;
+            right: 2.5rem !important;
+        }
+    }
+
+    .Reaction {
+        overflow: hidden;
+        padding: 0px 30px 20px 30px !important;
+        .Reactionmain{
+            grid-template-columns: none  !important;
+        }
+        .ReactionsmainImg{
+            margin-left: 50px;
+        }
+        .ReactionsmainCarusel{
+            margin-left: 53px;
+        }
+    }
+
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .JoinUsSection {
+        .JoinUsSectionImg {
+            overflow: hidden;
+        }
+
+        .JoinUsSectionImgText {
+            width: 603px;
+        }
+
+        .JoinUsSectionImgText h1 {
+            font-size: 58px;
+        }
+
+        .JoinUsSectionImgText ul {
+            width: 529px;
+        }
+    }
+
+    .About {
+        padding: 120px 0px 0px 0px !important;
+
+        .AboutCards {
+            gap: 0px;
+        }
+
+        .AboutCards .Card {
+            margin-top: 22px;
+        }
+
+    }
+
+    .Scholarships {
+        overflow: hidden;
+        padding: 0px 0px 120px 0px !important;
+        margin-left: 35px;
+
+        .cards {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        button {
+            top: 69rem !important;
+            right: 5.5rem !important;
+        }
+    }
+
+    .Reaction {
+        overflow: hidden;
+        padding: 0px 30px 0px 30px !important;
+        .ReactionsmainImg{
+            width: 235px;
+            margin-top: -140px !important;
+        }
+    }
+
+
+
+}

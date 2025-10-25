@@ -1,70 +1,34 @@
-# Getting Started with Create React App
+# 🎨 Design School Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Bu layihə **React**, **TypeScript** və **Tailwind CSS** istifadə edilərək hazırlanmış müasir veb saytdır.  
+Layihənin məqsədi tədris mərkəzinin ixtisaslarını, əlaqə məlumatlarını və sosial media keçidlərini istifadəçilərə sadə və cəlbedici interfeys ilə təqdim etməkdir.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Texnologiyalar
 
-### `npm start`
+Bu layihədə aşağıdakı texnologiyalardan istifadə olunub:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ⚛️ **React.js** — komponent əsaslı arxitektura üçün  
+- 🧩 **TypeScript** — təhlükəsiz və güclü tipləmə sistemi üçün  
+- 🎨 **Tailwind CSS** — çevik və sürətli stil vermə üçün  
+- 📦 **React Icons** — sosial media və UI ikonları üçün  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ⚙️ Qurulma və İşə Salma
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Layihəni yerli kompüterdə işlətmək üçün:
 
-### `npm run build`
+```bash
+# 1. Reponu klonla
+git clone https://github.com/senin-adin/design-school.git
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# 2. Layihə qovluğuna keç
+cd design-school
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# 3. Lazımi paketləri yüklə
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# 4. Layihəni işə sal
+npm start

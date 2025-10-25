@@ -1,0 +1,23 @@
+.Footer {
+  background-color: #023047;
+  display: flex;
+  justify-content: space-between;
+  height: 309px;
+  padding: 37px 80px 0px 80px;
+  color: white;
+}
+.FooterSpecialty {
+  font-size: 20px;
+}
+.FooterContack li {
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .Footer {
+    padding: 37px 30px 0px 80px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: 500px;
+  }
+}/*# sourceMappingURL=index.css.map */

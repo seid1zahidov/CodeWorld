@@ -1,0 +1,75 @@
+header {
+  background-color: rgba(162, 88, 5, 0.2);
+}
+header .MobilMenu {
+  display: none;
+}
+header .Header {
+  display: grid;
+  grid-template-columns: 20% 60% 20%;
+  align-items: center;
+  padding: 12px 20px 12px 20px;
+}
+header .Headerlogo img {
+  width: 100%;
+  height: auto;
+}
+header .HeaderText ul {
+  display: flex;
+  gap: 21.8px;
+  justify-content: center;
+}
+header .HeaderText ul li {
+  font-size: 24px;
+  font-weight: 500;
+  font-style: Medium;
+  color: #023047;
+}
+header .HeaderRegister {
+  text-align: end;
+  color: #023047;
+}
+header .HeaderRegister button {
+  width: 160px;
+  height: 62px;
+  background-color: #D1B200;
+  font-size: 24px;
+  border-radius: 23px;
+  font-weight: 500;
+  font-style: medium;
+}
+
+@media (max-width: 480px) {
+  .Header {
+    padding: 14px 9px 12px 9px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+  }
+  .HeaderLogo {
+    width: 115px;
+    height: 21px;
+  }
+  .MobilMenu {
+    display: block !important;
+  }
+  .HeaderText {
+    display: none;
+  }
+  .HeaderRegister {
+    display: none;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  header .HeaderText ul {
+    gap: 9px;
+    font-size: 16px;
+  }
+  header li {
+    font-size: 16.87px !important;
+  }
+  header .HeaderRegister button {
+    font-size: 16px !important;
+    width: 112px !important;
+    height: 43px !important;
+  }
+}/*# sourceMappingURL=Header.css.map */
